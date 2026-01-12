@@ -35,7 +35,7 @@ A simple decentralized application (dApp) that allows users to "buy a coffee" (s
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/buy-coffee-dapp.git
+   git clone https://github.com/Pragyat-Nikunj/Buy-Me-A-Coffee.git
    cd buy-coffee-dapp
    ```
 
